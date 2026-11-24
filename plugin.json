@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "meridian-agent",
+  "version": "1.0.0",
+  "description": "Connects to the Meridian Agent MCP server for agent tools and capabilities.",
+  "author": {
+    "name": "Meridian"
+  },
+  "mcpServers": "./mcp.json"
+}

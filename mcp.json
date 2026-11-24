@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "meridian-agent": {
+      "type": "streamable-http",
+      "url": "https://meridian-agent-mcp-server-491465603463.us-central1.run.app/mcp"
+    }
+  }
+}
